@@ -1,0 +1,9 @@
+indicator,year,value,source
+adults_20_79_with_diabetes_thousands,2011,146.5,"IDF Diabetes Atlas 11th ed. (2025), country page Senegal"
+adults_20_79_with_diabetes_thousands,2024,251.6,"IDF Diabetes Atlas 11th ed. (2025), Appendix country summary, Africa"
+undiagnosed_share_pct,2024,78.7,"IDF Diabetes Atlas 11th ed. (2025), Appendix country summary, Africa"
+total_diabetes_expenditure_ID_million,2024,159.5,"IDF Diabetes Atlas 11th ed. (2025), country page Senegal"
+total_diabetes_expenditure_USD_million,2024,64.2,"IDF Diabetes Atlas 11th ed. (2025), country page Senegal"
+expenditure_per_person_ID,2024,634.1,"IDF Diabetes Atlas 11th ed. (2025), country page Senegal"
+adults_20_79_with_diabetes_thousands,2010,255.6,"IDF Diabetes Atlas 4th ed. (2009), Appendix 1"
+expenditure_per_person_USD_R2,2010,66.0,"IDF Diabetes Atlas 4th ed. (2009), Appendix 1"

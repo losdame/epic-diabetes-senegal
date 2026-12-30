@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# survey micro-data are not redistributed
+data/ehcvm/*.csv
+data/ehcvm/*.dta
+# generated manuscripts and Node modules
+manuscript/node_modules/
+manuscript/*.docx

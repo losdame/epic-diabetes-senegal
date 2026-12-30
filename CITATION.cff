@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the article and this replication package."
+title: "The macroeconomic footprint of diabetes in Senegal, 2010–2023: replication package"
+type: software
+authors:
+  - family-names: Lo
+    given-names: Serigne Dame
+    affiliation: "Université Cheikh Anta Diop de Dakar (UCAD), EDJPEG"
+    email: serignedame2.lo@ucad.edu.sn
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # to complete
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/losdame/epic-diabetes-senegal"
+keywords:
+  - diabetes
+  - health economics
+  - EPIC-H
+  - Shapley decomposition
+  - Senegal

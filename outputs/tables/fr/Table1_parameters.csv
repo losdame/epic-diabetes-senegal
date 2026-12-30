@@ -1,0 +1,9 @@
+﻿Symbole,Paramètre,Valeur centrale,Plage d'incertitude,Source
+α,Élasticité de la production au capital,"0,35","0,30–0,40",Grossmann et al. (2013); Mané et al. (2019)
+δ,Taux de dépréciation,"0,05","0,03–0,08","PWT 11.0 (Sénégal : 0,048 en moyenne, 2010–2023) ; Cuddington (1993)"
+"η₁, η₂, η₃",Coefficients de Mincer,"0,091 ; 0,1301 ; −0,0023",—,Psacharopoulos & Patrinos (2018); Heckman et al. (2006)
+p,Persistance de la morbidité,"0,95","0,85–0,99",GBD 2023 : prévalence/incidence
+χₜ,Part des dépenses évitées réinvestie,"Taux d'épargne brute (14,4–22,3 %)",—,World Bank WDI (NY.GNS.ICTR.ZS); Chen et al. (2026)
+R,Ratio de coût du diabète,2,"1,5–3 (mode 2 pour le Monte-Carlo)",Williams et al. (2020); IDF (2025)
+r,Taux d'actualisation,"0,02","0; 0,03 (séparément)","Chen et al. (2023, 2026)"
+ρ,Degré de neutralisation,1,0–1,—

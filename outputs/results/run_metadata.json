@@ -1,0 +1,23 @@
+{
+  "legacy_check_working_paper_v2_4": 517.2752850127857,
+  "central_specification": {
+    "alpha": 0.35,
+    "delta": 0.05,
+    "p": 0.95,
+    "r": 0.02,
+    "rho": 1.0,
+    "R": 2.0,
+    "chi": "savings",
+    "cost_method": "R"
+  },
+  "seed": 20260924,
+  "n_mc": 100000,
+  "n_sobol_base": 16384,
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "matplotlib": "3.11.2",
+  "SALib": "1.6.0",
+  "ehcvm_validation_source": "stored",
+  "runtime_seconds": 42.4
+}

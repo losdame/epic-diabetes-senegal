@@ -1,0 +1,15 @@
+indicator,value
+burden_ppp2021_million,492.81953630912886
+burden_fcfa_billion,109.76965941522995
+burden_usd_market_million,197.95056316528746
+share_cum_disc_gdp_pct,0.07281837408885623
+share_gdp2010_pct,1.2021146596260082
+undiscounted_burden_million,590.4195679004115
+undiscounted_share_cum_gdp_pct,0.07573694203716422
+mean_annual_loss_undiscounted,42.17282627860082
+loss_2023_million,90.15368775567913
+loss_2023_pct_gdp,0.12146814778574777
+capital_gap_2023_million,380.6342488642549
+extra_population_2023,16390.76850034413
+ppp_factor_fcfa_per_id,222.73804370120425
+xr_fcfa_per_usd_2021,554.530675033104

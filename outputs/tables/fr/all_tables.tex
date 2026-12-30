@@ -1,0 +1,160 @@
+\begin{table}[htbp]
+\centering
+\caption{Paramètres de la spécification centrale et plages d'incertitude}
+\label{tab:Table1_parameters}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Symbole & Paramètre & Valeur centrale & Plage d'incertitude & Source \\
+\midrule
+α & Élasticité de la production au capital & 0,35 & 0,30–0,40 & Grossmann et al. (2013); Mané et al. (2019) \\
+δ & Taux de dépréciation & 0,05 & 0,03–0,08 & PWT 11.0 (Sénégal : 0,048 en moyenne, 2010–2023) ; Cuddington (1993) \\
+η₁, η₂, η₃ & Coefficients de Mincer & 0,091 ; 0,1301 ; −0,0023 & — & Psacharopoulos \& Patrinos (2018); Heckman et al. (2006) \\
+p & Persistance de la morbidité & 0,95 & 0,85–0,99 & GBD 2023 : prévalence/incidence \\
+χₜ & Part des dépenses évitées réinvestie & Taux d'épargne brute (14,4–22,3 \%) & — & World Bank WDI (NY.GNS.ICTR.ZS); Chen et al. (2026) \\
+R & Ratio de coût du diabète & 2 & 1,5–3 (mode 2 pour le Monte-Carlo) & Williams et al. (2020); IDF (2025) \\
+r & Taux d'actualisation & 0,02 & 0; 0,03 (séparément) & Chen et al. (2023, 2026) \\
+ρ & Degré de neutralisation & 1 & 0–1 & — \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Calibration du coût de traitement du diabète (méthode R = 2), années choisies}
+\label{tab:Table2_treatment_costs}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Année & Dépense de santé (M$) & Prévalence π (\%) & Part du diabète (\%) & Coût de traitement, R = 2 (M$) & Coût par cas ($) & Taux d'épargne χ (\%) \\
+\midrule
+2010 & 1 651 & 4,03 & 3,87 & 64,0 & 126 & 16,3 \\
+2013 & 1 941 & 4,18 & 4,01 & 77,8 & 136 & 16,3 \\
+2016 & 2 263 & 4,27 & 4,10 & 92,7 & 144 & 16,9 \\
+2019 & 2 853 & 4,38 & 4,20 & 119,8 & 167 & 19,0 \\
+2021 & 3 044 & 4,51 & 4,32 & 131,5 & 169 & 22,3 \\
+2023 & 3 209 & 4,70 & 4,49 & 144,0 & 170 & 17,6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Fardeau macroéconomique du diabète, scénario central, 2010–2023}
+\label{tab:Table3_headline}
+\small
+\begin{tabular}{lr}
+\toprule
+Indicateur & Valeur \\
+\midrule
+Fardeau cumulé actualisé (M$ PPA 2021) & 492,8 \\
+Équivalent en milliards de FCFA de 2021 & 109,8 \\
+Équivalent en M$ US au taux de change de marché & 198,0 \\
+Part du PIB cumulé actualisé & 0,073 \% \\
+Fardeau non actualisé (M$) & 590,4 \\
+Perte annuelle moyenne non actualisée (M$) & 42,2 \\
+Perte de production en 2023 (M$) & 90,2 \\
+Perte en 2023, part du PIB de 2023 & 0,121 \% \\
+Écart de stock de capital en 2023 (M$) & 380,6 \\
+Population supplémentaire en 2023 (personnes) & 16 391 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Décomposition de Shapley du fardeau selon le scénario épidémiologique (M$ PPA 2021)}
+\label{tab:Table4_shapley}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Canal & Bas – M$ & Bas – \% & Central – M$ & Central – \% & Haut – M$ & Haut – \% \\
+\midrule
+Mortalité prématurée & 92,3 & 27,4 \% & 150,0 & 30,4 \% & 223,6 & 32,7 \% \\
+Morbidité & 149,8 & 44,4 \% & 231,5 & 47,0 \% & 330,4 & 48,4 \% \\
+Traitement-capital & 95,1 & 28,2 \% & 111,3 & 22,6 \% & 129,2 & 18,9 \% \\
+Total & 337,2 & 100,0 \% & 492,8 & 100,0 \% & 683,2 & 100,0 \% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Distribution simulée du fardeau (Monte-Carlo, 100 000 tirages)}
+\label{tab:Table5_uncertainty}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Scénario & Déterministe & Médiane & Moyenne & Écart-type & Intervalle 95 \% (M$) & Intervalle 95 \% (\% PIB) \\
+\midrule
+Bas & 337,2 & 339,2 & 341,1 & 32,3 & 283,6 – 407,6 & 0,042 – 0,060 \\
+Central & 492,8 & 491,8 & 493,4 & 40,6 & 419,6 – 576,1 & 0,062 – 0,085 \\
+Haut & 683,2 & 678,1 & 679,6 & 51,2 & 586,3 – 782,9 & 0,087 – 0,116 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Indices de sensibilité de Sobol (scénario central)}
+\label{tab:Table6_sobol}
+\small
+\begin{tabular}{lrr}
+\toprule
+Paramètre & S1 & ST \\
+\midrule
+R (ratio de coût du diabète) & 0,767 (± 0,017) & 0,775 (± 0,016) \\
+p (persistance de la morbidité) & 0,224 (± 0,009) & 0,224 (± 0,005) \\
+α (élasticité du capital) & 0,001 (± 0,002) & 0,008 (± 0,000) \\
+δ (dépréciation) & 0,000 (± 0,001) & 0,001 (± 0,000) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Analyses de sensibilité déterministes (scénario central)}
+\label{tab:Table7_sensitivity}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Spécification & Fardeau (M$) & \% PIB cumulé & Mortalité (\%) & Morbidité (\%) & Traitement (\%) \\
+\midrule
+Spécification centrale & 492,8 & 0,073 & 30,4 & 47,0 & 22,6 \\
+χ = 0,10 (Mané et al., 2019) & 447,5 & 0,066 & 33,5 & 51,7 & 14,8 \\
+R = 3 & 595,5 & 0,088 & 25,2 & 38,9 & 35,9 \\
+Coûts : cas diagnostiqués & 439,8 & 0,065 & 34,1 & 52,6 & 13,3 \\
+Coûts : effectifs IDF & 458,5 & 0,068 & 32,7 & 50,5 & 16,8 \\
+Coût par cas × cas GBD (15 ans et +) & 655,1 & 0,097 & 22,9 & 35,3 & 41,8 \\
+α = 0,30 & 495,4 & 0,073 & 31,9 & 49,2 & 18,8 \\
+α = 0,40 & 490,0 & 0,072 & 28,9 & 44,6 & 26,5 \\
+α = 0,50 (PWT) & 483,4 & 0,071 & 25,5 & 39,3 & 35,2 \\
+δ = 0,03 & 491,3 & 0,073 & 30,0 & 46,3 & 23,7 \\
+δ = 0,08 & 494,9 & 0,073 & 31,0 & 47,9 & 21,1 \\
+p = 0,85 & 438,3 & 0,065 & 34,2 & 40,4 & 25,4 \\
+p = 0,99 & 522,6 & 0,077 & 28,7 & 50,0 & 21,3 \\
+Multiplicateur YLD/YLL : 0,5 & 377,0 & 0,056 & 39,8 & 30,7 & 29,5 \\
+Multiplicateur YLD/YLL : 1,5 & 608,8 & 0,090 & 24,7 & 57,1 & 18,3 \\
+r = 0 \% & 590,4 & 0,076 & 30,5 & 47,0 & 22,6 \\
+r = 3 \% & 451,5 & 0,071 & 30,4 & 47,0 & 22,6 \\
+h(65+) = h(60–64) & 553,3 & 0,082 & 34,3 & 45,6 & 20,1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Dépenses de santé et ratio de coût implicite (EHCVM 2021/22)}
+\label{tab:TableA1_ehcvm_cost_ratio}
+\small
+\begin{tabular}{lrr}
+\toprule
+Indicateur & Valeur & IC à 95 \% \\
+\midrule
+Dépense directe annuelle, diabète déclaré (FCFA) & 214 015 & — \\
+Dépense directe annuelle, 50–70 ans ne déclarant pas le diabète (FCFA) & 37 931 & — \\
+Ratio de dépense & 5,64 & 3,79–8,36 \\
+Ratio de coût implicite R & 1,99 & 1,59–2,57 \\
+\bottomrule
+\end{tabular}
+\end{table}

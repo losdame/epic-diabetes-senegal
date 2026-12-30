@@ -1,0 +1,10 @@
+| Symbol     | Parameter                          | Central value                   | Uncertainty range                 | Source                                                             |
+|:-----------|:-----------------------------------|:--------------------------------|:----------------------------------|:-------------------------------------------------------------------|
+| α          | Output elasticity of capital       | 0.35                            | 0.30–0.40                         | Grossmann et al. (2013); Mané et al. (2019)                        |
+| δ          | Depreciation rate                  | 0.05                            | 0.03–0.08                         | PWT 11.0 (Senegal: 0.048 on average, 2010–2023); Cuddington (1993) |
+| η₁, η₂, η₃ | Mincer coefficients                | 0.091; 0.1301; −0.0023          | —                                 | Psacharopoulos & Patrinos (2018); Heckman et al. (2006)            |
+| p          | Morbidity persistence              | 0.95                            | 0.85–0.99                         | GBD 2023: prevalence/incidence                                     |
+| χₜ         | Share of avoided spending invested | Gross savings rate (14.4–22.3%) | —                                 | World Bank WDI (NY.GNS.ICTR.ZS); Chen et al. (2026)                |
+| R          | Diabetes cost ratio                | 2                               | 1.5–3 (mode 2 in the Monte Carlo) | Williams et al. (2020); IDF (2025)                                 |
+| r          | Discount rate                      | 0.02                            | 0; 0.03 (separately)              | Chen et al. (2023, 2026)                                           |
+| ρ          | Degree of neutralization           | 1                               | 0–1                               | —                                                                  |
